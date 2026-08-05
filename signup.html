@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GripNova - Create Your Account</title>
+  
+  <!-- Core CDNs -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+  <style>
+    body.auth-body {
+      background: var(--bg-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Ambient background blobs */
+    .bg-blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      opacity: 0.15;
+      animation: float-blob 8s ease-in-out infinite;
+    }
+    .blob-1 {
+      width: 300px;
+      height: 300px;
+      background: var(--secondary-color);
+      top: 10%;
+      left: 10%;
+    }
+    .blob-2 {
+      width: 400px;
+      height: 400px;
+      background: var(--accent-color);
+      bottom: 10%;
+      right: 10%;
+      animation-delay: -4s;
+    }
+
+    @keyframes float-blob {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-20px) scale(1.05); }
+    }
+
+    /* Auth Card container styling */
+    .auth-container {
+      width: 100%;
+      max-width: 520px;
+      padding: 20px;
+      z-index: 1;
+    }
+
+    .auth-card {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: var(--glass-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    /* Custom input controls */
+    .auth-input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .auth-input-group > i {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      transition: var(--transition-smooth);
+    }
+
+    .auth-input-group .form-control {
+      padding-left: 45px;
+      padding-right: 45px;
+      height: 52px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      transition: var(--transition-smooth);
+    }
+
+    .auth-input-group .form-control:focus {
+      border-color: var(--secondary-color);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+      background: var(--bg-primary);
+    }
+
+    .auth-input-group .form-control:focus + i {
+      color: var(--secondary-color);
+    }
+
+    .password-toggle {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: var(--transition-smooth);
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+    .password-toggle:hover {
+      color: var(--text-primary);
+    }
+
+    /* Social buttons */
+    .social-btn {
+      height: 48px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: var(--transition-smooth);
+      width: 100%;
+    }
+    .social-btn:hover {
+      background: var(--bg-tertiary);
+      border-color: var(--text-muted);
+      transform: translateY(-2px);
+    }
+
+    /* Floating theme switch in auth */
+    .auth-theme-toggle {
+      position: fixed;
+      top: 30px;
+      right: 30px;
+      z-index: 10;
+    }
+
+    @media (max-width: 991px) {
+      body.auth-body {
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+      .auth-theme-toggle {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0 30px;
+        margin-top: 30px;
+        margin-bottom: 0;
+      }
+      .auth-container {
+        margin-top: auto;
+        margin-bottom: auto;
+      }
+    }
+
+    .divider-text {
+      position: relative;
+      text-align: center;
+      margin: 25px 0;
+    }
+    .divider-text::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: var(--border-color);
+      z-index: 0;
+    }
+    .divider-text span {
+      position: relative;
+      background: var(--bg-primary);
+      padding: 0 15px;
+      color: var(--text-muted);
+      font-size: 13px;
+      z-index: 1;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body class="auth-body">
+
+  <!-- Background Blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+
+  <!-- Theme & RTL Toggle -->
+  <div class="auth-theme-toggle d-flex gap-2">
+    <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+    <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+  </div>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      
+      <!-- Brand Logo / Header -->
+      <div class="text-center mb-4">
+        <a href="index.html" class="d-inline-block mb-2">
+          <img src="images/logo.svg" alt="GripNova Logo" height="42">
+        </a>
+        <h4 class="fw-bold text-dark-custom m-0">Create Account</h4>
+        <p class="text-secondary text-sm mt-1 mb-0">Register today to secure priority booking and OEM calibration warranties.</p>
+      </div>
+
+      <!-- Signup Form -->
+      <form id="signup-form" novalidate>
+        
+        <!-- Full Name Input -->
+        <div class="auth-input-group">
+          <input type="text" id="fullname" class="form-control" placeholder="Full Name" required>
+          <i class="fas fa-user"></i>
+          <div class="invalid-feedback text-xs mt-1">Please enter your full name.</div>
+        </div>
+
+        <!-- Email Input -->
+        <div class="auth-input-group">
+          <input type="email" id="email" class="form-control" placeholder="Email Address" required>
+          <i class="fas fa-envelope"></i>
+          <div class="invalid-feedback text-xs mt-1">Please enter a valid email address.</div>
+        </div>
+
+        <!-- Phone Number Input -->
+        <div class="auth-input-group">
+          <input type="tel" id="phone" class="form-control" placeholder="Phone Number" required>
+          <i class="fas fa-phone"></i>
+          <div class="invalid-feedback text-xs mt-1">Please enter a valid phone number.</div>
+        </div>
+
+        <!-- Password Input -->
+        <div class="auth-input-group">
+          <input type="password" id="password" class="form-control" placeholder="Password (Min. 6 characters)" required>
+          <i class="fas fa-lock"></i>
+          <button type="button" class="password-toggle" id="toggle-pwd-btn" aria-label="Toggle password visibility">
+            <i class="fas fa-eye" id="toggle-pwd-eye"></i>
+          </button>
+          <div class="invalid-feedback text-xs mt-1">Password must be at least 6 characters long.</div>
+        </div>
+
+        <!-- Confirm Password Input -->
+        <div class="auth-input-group">
+          <input type="password" id="confirm-password" class="form-control" placeholder="Confirm Password" required>
+          <i class="fas fa-lock"></i>
+          <button type="button" class="password-toggle" id="toggle-cpwd-btn" aria-label="Toggle password visibility">
+            <i class="fas fa-eye" id="toggle-cpwd-eye"></i>
+          </button>
+          <div class="invalid-feedback text-xs mt-1">Passwords do not match.</div>
+        </div>
+
+        <!-- Accept Terms Checkbox -->
+        <div class="form-check mb-4">
+          <input class="form-check-input" type="checkbox" id="accept-terms" required>
+          <label class="form-check-label text-sm text-secondary" for="accept-terms">
+            I accept the <a href="#" class="text-warning">Terms of Service</a> &amp; <a href="#" class="text-warning">Privacy Policy</a>.
+          </label>
+          <div class="invalid-feedback text-xs mt-1">You must accept the terms to continue.</div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="submit-btn" class="btn-premium w-100 py-3 mb-3">Create Account</button>
+
+        <div class="divider-text">
+          <span>OR</span>
+        </div>
+
+        <!-- Social Signups -->
+        <div class="d-flex justify-content-center gap-3 mb-4">
+          <button type="button" class="social-btn" style="width: 50px; height: 50px; flex-shrink: 0; padding: 0; border-radius: 50%;">
+            <i class="fab fa-google text-danger fs-5"></i>
+          </button>
+          <button type="button" class="social-btn" style="width: 50px; height: 50px; flex-shrink: 0; padding: 0; border-radius: 50%;">
+            <i class="fab fa-facebook text-primary fs-5"></i>
+          </button>
+          <button type="button" class="social-btn" style="width: 50px; height: 50px; flex-shrink: 0; padding: 0; border-radius: 50%;">
+            <i class="fab fa-apple text-dark fs-5"></i>
+          </button>
+        </div>
+
+        <!-- Redirect to Login -->
+        <div class="text-center">
+          <p class="text-secondary text-sm m-0">Already have an account? <a href="login.html" class="text-warning fw-bold">Login</a></p>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Theme logic helper
+      const themeToggle = document.getElementById("theme-toggle");
+      if (themeToggle) {
+        const currentTheme = localStorage.getItem("theme") || "light";
+        document.documentElement.setAttribute("data-theme", currentTheme);
+        updateThemeIcon(currentTheme);
+
+        themeToggle.addEventListener("click", () => {
+          let theme = document.documentElement.getAttribute("data-theme");
+          let newTheme = theme === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", newTheme);
+          localStorage.setItem("theme", newTheme);
+          updateThemeIcon(newTheme);
+        });
+      }
+
+      // RTL Toggle
+      const rtlToggle = document.getElementById("rtl-toggle");
+      const rtlStyleLink = document.getElementById("rtl-style");
+      if (rtlToggle) {
+        const isRtl = localStorage.getItem("rtl") === "true";
+        setRtlMode(isRtl);
+
+        rtlToggle.addEventListener("click", () => {
+          const currentlyRtl = document.documentElement.getAttribute("dir") === "rtl";
+          setRtlMode(!currentlyRtl);
+        });
+      }
+
+      function setRtlMode(enable) {
+        if (enable) {
+          document.documentElement.setAttribute("dir", "rtl");
+          document.documentElement.setAttribute("lang", "ar");
+          localStorage.setItem("rtl", "true");
+          if (rtlStyleLink) rtlStyleLink.removeAttribute("disabled");
+        } else {
+          document.documentElement.removeAttribute("dir");
+          document.documentElement.setAttribute("lang", "en");
+          localStorage.setItem("rtl", "false");
+          if (rtlStyleLink) rtlStyleLink.setAttribute("disabled", "true");
+        }
+      }
+
+      function updateThemeIcon(theme) {
+        const icon = themeToggle.querySelector("i");
+        if (icon) {
+          icon.className = theme === "dark" ? "fas fa-sun" : "fas fa-moon";
+        }
+      }
+
+      // Password visibility toggle helper
+      function setupPasswordToggle(inputEl, btnEl, eyeEl) {
+        if (btnEl && inputEl && eyeEl) {
+          btnEl.addEventListener("click", () => {
+            const type = inputEl.getAttribute("type") === "password" ? "text" : "password";
+            inputEl.setAttribute("type", type);
+            eyeEl.className = type === "password" ? "fas fa-eye" : "fas fa-eye-slash";
+          });
+        }
+      }
+
+      setupPasswordToggle(
+        document.getElementById("password"),
+        document.getElementById("toggle-pwd-btn"),
+        document.getElementById("toggle-pwd-eye")
+      );
+
+      setupPasswordToggle(
+        document.getElementById("confirm-password"),
+        document.getElementById("toggle-cpwd-btn"),
+        document.getElementById("toggle-cpwd-eye")
+      );
+
+      // Form validation
+      const signupForm = document.getElementById("signup-form");
+      const submitBtn = document.getElementById("submit-btn");
+
+      if (signupForm) {
+        signupForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          let valid = true;
+
+          // Full Name Validation
+          const fullname = document.getElementById("fullname");
+          if (fullname.value.trim() === "") {
+            fullname.classList.add("is-invalid");
+            valid = false;
+          } else {
+            fullname.classList.remove("is-invalid");
+          }
+
+          // Email Validation
+          const email = document.getElementById("email");
+          const emailPattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+          if (!emailPattern.test(email.value)) {
+            email.classList.add("is-invalid");
+            valid = false;
+          } else {
+            email.classList.remove("is-invalid");
+          }
+
+          // Phone Validation
+          const phone = document.getElementById("phone");
+          if (phone.value.trim().length < 8) {
+            phone.classList.add("is-invalid");
+            valid = false;
+          } else {
+            phone.classList.remove("is-invalid");
+          }
+
+          // Password Validation
+          const password = document.getElementById("password");
+          if (password.value.trim().length < 6) {
+            password.classList.add("is-invalid");
+            valid = false;
+          } else {
+            password.classList.remove("is-invalid");
+          }
+
+          // Confirm Password Validation
+          const confirmPassword = document.getElementById("confirm-password");
+          if (confirmPassword.value !== password.value || confirmPassword.value.trim() === "") {
+            confirmPassword.classList.add("is-invalid");
+            valid = false;
+          } else {
+            confirmPassword.classList.remove("is-invalid");
+          }
+
+          // Accept Terms Validation
+          const acceptTerms = document.getElementById("accept-terms");
+          if (!acceptTerms.checked) {
+            acceptTerms.classList.add("is-invalid");
+            valid = false;
+          } else {
+            acceptTerms.classList.remove("is-invalid");
+          }
+
+          if (valid) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Registering...';
+            
+            setTimeout(() => {
+              alert("Registration successful! Welcome to GripNova.");
+              window.location.href = "login.html";
+            }, 1500);
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+
+

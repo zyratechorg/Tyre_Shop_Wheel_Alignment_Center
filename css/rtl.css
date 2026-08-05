@@ -1,0 +1,58 @@
+/* RTL Language Overrides */
+[dir="rtl"] {
+  direction: rtl;
+  unicode-bidi: embed;
+  text-align: right;
+}
+
+[dir="rtl"] body {
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+[dir="rtl"] .ms-auto {
+  margin-right: auto !important;
+  margin-left: unset !important;
+}
+
+[dir="rtl"] .me-auto {
+  margin-left: auto !important;
+  margin-right: unset !important;
+}
+
+[dir="rtl"] .float-start {
+  float: right !important;
+}
+
+[dir="rtl"] .float-end {
+  float: left !important;
+}
+
+[dir="rtl"] .text-start {
+  text-align: right !important;
+}
+
+[dir="rtl"] .text-end {
+  text-align: left !important;
+}
+
+[dir="rtl"] .nav-link-grip::after {
+  right: 16px;
+  left: unset;
+}
+
+[dir="rtl"] footer a:hover {
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+/* F: RTL Checklist Layout Left-Aligned instead of Centered */
+[dir="rtl"] ul.list-unstyled li {
+  text-align: left !important;
+  justify-content: flex-start !important;
+  flex-direction: row !important;
+}
+
+[dir="rtl"] ul.list-unstyled li i, [dir="rtl"] ul.list-unstyled li svg {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}

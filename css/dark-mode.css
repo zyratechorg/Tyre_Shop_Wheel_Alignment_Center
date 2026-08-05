@@ -1,0 +1,46 @@
+/* Dark Mode Specific Overrides */
+[data-theme="dark"] body {
+  background-color: #090d16;
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .navbar-grip.scrolled {
+  background-color: #090d16;
+  border-bottom: 1px solid #1e293b;
+}
+
+[data-theme="dark"] .glass-panel {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .btn-outline-premium {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+[data-theme="dark"] .btn-outline-premium:hover {
+  background: #ffffff;
+  color: #090d16;
+}
+
+[data-theme="dark"] .navbar-grip .navbar-brand,
+[data-theme="dark"] footer img[alt*="Logo"] {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="dark"] .bg-light-custom {
+  background-color: #0f172a !important;
+}
+
+[data-theme="dark"] .text-dark-custom {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .border-light-custom {
+  border-color: #1e293b !important;
+}
+
+[data-theme="dark"] .btn-premium::before {
+  background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
+}

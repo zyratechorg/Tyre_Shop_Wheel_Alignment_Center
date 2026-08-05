@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GripNova - Contact Us - Locate Our Workshop</title>
+  
+  <meta name="description" content="Get directions to the GripNova tyre shop and alignment center. Map, working hours, WhatsApp chat, and emergency service contact details.">
+  <meta property="og:title" content="GripNova - Contact Us">
+
+  <!-- Core CDNs -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-xl navbar-grip scrolled">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="GripNova Logo" height="42">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GripNova</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="tyres.html">Tyres</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="wheel-alignment.html">Alignment</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip active text-warning" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="display-4 fw-bold text-white mb-2">Contact Us</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-center text-white-50">
+          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+          <li class="breadcrumb-item active text-warning" aria-current="page">Contact</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Section 2: Contact Info Grid -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-4">
+      <div class="row g-4 text-center">
+        <!-- Address -->
+        <div class="col-md-3">
+          <div class="glass-panel p-4 h-100">
+            <i class="fas fa-map-marker-alt text-warning fa-2x mb-3"></i>
+            <h5 class="fw-bold">Workshop Address</h5>
+            <p class="text-secondary text-sm m-0">100 Grip Avenue, Sector 5, Automotive District</p>
+          </div>
+        </div>
+        <!-- Hours -->
+        <div class="col-md-3">
+          <div class="glass-panel p-4 h-100">
+            <i class="fas fa-clock text-warning fa-2x mb-3"></i>
+            <h5 class="fw-bold">Working Hours</h5>
+            <p class="text-secondary text-sm m-0">Mon - Fri: 8 AM - 7 PM<br>Sat: 9 AM - 5 PM</p>
+          </div>
+        </div>
+        <!-- Phone & WhatsApp -->
+        <div class="col-md-3">
+          <div class="glass-panel p-4 h-100">
+            <i class="fas fa-phone-alt text-warning fa-2x mb-3"></i>
+            <h5 class="fw-bold">Phone &amp; WhatsApp</h5>
+            <p class="text-secondary text-sm m-0">+1 (800) 555-GRIP<br>WhatsApp: +1 (800) 555-1234</p>
+          </div>
+        </div>
+        <!-- Email -->
+        <div class="col-md-3">
+          <div class="glass-panel p-4 h-100">
+            <i class="fas fa-envelope text-warning fa-2x mb-3"></i>
+            <h5 class="fw-bold">Email Desk</h5>
+            <p class="text-secondary text-sm m-0">support@gripnova.com<br>info@gripnova.com</p>
+            <div class="d-flex justify-content-center gap-2 mt-3">
+              <a href="#" class="control-btn" style="width: 32px; height: 32px; font-size: 13px;"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="control-btn" style="width: 32px; height: 32px; font-size: 13px;"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" class="control-btn" style="width: 32px; height: 32px; font-size: 13px;"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="control-btn" style="width: 32px; height: 32px; font-size: 13px;"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section 4: General Query Form -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-4 mx-auto" style="max-width: 700px;">
+      <div class="glass-panel p-5">
+        <h3 class="fw-bold text-center mb-4">Send a Message</h3>
+        <form>
+          <div class="mb-3">
+            <label class="form-label text-sm fw-bold">Full Name</label>
+            <input type="text" class="form-control bg-tertiary border p-3" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-sm fw-bold">Email Address</label>
+            <input type="email" class="form-control bg-tertiary border p-3" required>
+          </div>
+          <div class="mb-4">
+            <label class="form-label text-sm fw-bold">Message Details</label>
+            <textarea class="form-control bg-tertiary border p-3" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-premium w-100 py-3">Submit Query</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Emergency Breakdown Hotline -->
+  <section class="py-5 bg-dark text-white text-center">
+    <div class="container py-4">
+      <h3 class="text-white fw-bold mb-2">Need Immediate Roadside Assistance?</h3>
+      <p class="text-light opacity-80 text-sm mb-4">Call our emergency recovery truck coordinator immediately for mobile puncture repairs.</p>
+      <div class="fs-4 fw-bold text-warning">+1 (800) 555-9111</div>
+    </div>
+  </section>
+
+  <!-- Section 6: Google Map -->
+  <section class="p-0 border-top border-bottom">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.183791899129!2d-73.98773128459368!3d40.74844047932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1625584852924!5m2!1sen!2sus" width="100%" height="450" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <img src="images/logo.svg" alt="GripNova Logo" class="mb-3" height="40">
+          <p class="opacity-70 mt-3">High-end automotive workshop providing tyre replacements, 3D computer alignments, suspension repair, and battery checks.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="control-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="control-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="about.html">About GripNova</a></li>
+            <li class="mb-2"><a href="gallery.html">Service Gallery</a></li>
+            <li class="mb-2"><a href="pricing.html">Pricing Packages</a></li>
+            <li class="mb-2"><a href="testimonials.html">Testimonials</a></li>
+            <li class="mb-2"><a href="faq.html">FAQs</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="wheel-alignment.html">3D Wheel Alignment</a></li>
+            <li class="mb-2"><a href="services.html">Wheel Balancing</a></li>
+            <li class="mb-2"><a href="tyres.html">Tyre Installation</a></li>
+            <li class="mb-2"><a href="services.html">Brake Inspection</a></li>
+            <li class="mb-2"><a href="services.html">Suspension Tuning</a></li>
+            <li class="mb-2"><a href="services.html">Nitrogen Filling</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Working Hours</h5>
+          <ul class="list-unstyled opacity-80">
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Mon - Fri: 8:00 AM - 7:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sat: 9:00 AM - 5:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sun: Emergency Only</li>
+            <li class="mb-2"><i class="fas fa-phone-alt me-2 text-warning"></i>+1 (800) 555-GRIP</li>
+          </ul>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+        <p class="text-sm m-0 opacity-60">&copy; 2026 GripNova Tyre Center. All rights reserved.</p>
+        <p class="text-sm m-0 opacity-60"><a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+

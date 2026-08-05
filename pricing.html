@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GripNova - Pricing Packages - Standard, Premium &amp; Fleet Care</title>
+  
+  <meta name="description" content="View transparent alignment, balancing, and tyre maintenance pricing plans at GripNova. Options for luxury cars, sports fleets, and daily commuters.">
+  <meta property="og:title" content="GripNova - Pricing Packages">
+
+  <!-- Core CDNs -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-xl navbar-grip scrolled">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="GripNova Logo" height="42">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GripNova</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="tyres.html">Tyres</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="wheel-alignment.html">Alignment</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip active" href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="display-4 fw-bold text-white mb-2">Service Pricing</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-center text-white-50">
+          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+          <li class="breadcrumb-item active text-warning" aria-current="page">Pricing</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Section 2: 5 Pricing Packages Grid -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-4">
+      <div class="row g-4 justify-content-center">
+        <!-- 1. Basic Service -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div class="glass-panel pricing-card p-4 h-100 d-flex flex-column">
+            <h5 class="fw-bold text-uppercase text-secondary">Basic Service</h5>
+            <div class="display-5 fw-bold text-warning my-3">$39</div>
+            <p class="text-secondary text-sm">Ideal for routine quarterly tyre inspections and pressure balances.</p>
+            <ul class="list-unstyled text-sm text-secondary mb-4 mt-auto">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Tyre Pressure Check</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>4-Tyre Rotation pattern</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Tread Depth Assessment</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-outline-premium w-100">Select Plan</a>
+          </div>
+        </div>
+        <!-- 2. Premium Package -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div class="glass-panel pricing-card p-4 h-100 d-flex flex-column border-warning border border-2 shadow">
+            <span class="badge bg-warning text-dark align-self-center mb-2 px-3 py-1 rounded-pill">BEST VALUE</span>
+            <h5 class="fw-bold text-uppercase">Premium Package</h5>
+            <div class="display-5 fw-bold text-warning my-3">$129</div>
+            <p class="text-secondary text-sm">Full track stabilization including laser wheel balancing and nitrogen refills.</p>
+            <ul class="list-unstyled text-sm text-secondary mb-4 mt-auto">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>3D Laser wheel alignment</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Dynamic wheel balancing</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Nitrogen fill &amp; pressure test</li>
+            </ul>
+            <a href="appointment.html" class="btn-premium w-100">Select Plan</a>
+          </div>
+        </div>
+        <!-- 3. Standard Package -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div class="glass-panel pricing-card p-4 h-100 d-flex flex-column">
+            <h5 class="fw-bold text-uppercase text-secondary">Standard Package</h5>
+            <div class="display-5 fw-bold text-warning my-3">$79</div>
+            <p class="text-secondary text-sm">Essential alignment calibration to prevent uneven tyre wear patterns.</p>
+            <ul class="list-unstyled text-sm text-secondary mb-4 mt-auto">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>3D computerized alignment</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Chassis check &amp; inspection</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Wheel hub rust cleaning</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-outline-premium w-100">Select Plan</a>
+          </div>
+        </div>
+        <!-- 4. Luxury Performance Package -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div class="glass-panel pricing-card p-4 h-100 d-flex flex-column">
+            <h5 class="fw-bold text-uppercase text-secondary">Luxury Performance</h5>
+            <div class="display-5 fw-bold text-warning my-3">$219</div>
+            <p class="text-secondary text-sm">Optimized for high-speed sports cars, track setups and adaptive suspension tuning.</p>
+            <ul class="list-unstyled text-sm text-secondary mb-4 mt-auto">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>All Premium package targets</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Adaptive suspension calibration</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Dynamic high-speed balancing</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-outline-premium w-100">Select Plan</a>
+          </div>
+        </div>
+        <!-- 5. Fleet Package -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div class="glass-panel pricing-card p-4 h-100 d-flex flex-column">
+            <h5 class="fw-bold text-uppercase text-secondary">Fleet Package</h5>
+            <div class="display-5 fw-bold text-warning my-3">Custom</div>
+            <p class="text-secondary text-sm">Volume pricing options for logistics trucks, service vans, and rental fleets.</p>
+            <ul class="list-unstyled text-sm text-secondary mb-4 mt-auto">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Priority priority booking bay</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Detailed digital reporting</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Custom contract invoice billing</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline-premium w-100">Contact Fleet Desk</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Itemized Service Price List -->
+  <section class="py-5 bg-secondary-custom">
+    <div class="container py-4">
+      <h3 class="fw-bold text-center mb-5">A La Carte Services</h3>
+      <div class="row g-4 mx-auto" style="max-width: 800px;">
+        <div class="col-12 d-flex justify-content-between border-bottom pb-2">
+          <span>Nitrogen Refill (Per Tyre)</span>
+          <span class="fw-bold text-warning">$5.00</span>
+        </div>
+        <div class="col-12 d-flex justify-content-between border-bottom pb-2">
+          <span>Puncture Repair (Vulcanized patch)</span>
+          <span class="fw-bold text-warning">$25.00</span>
+        </div>
+        <div class="col-12 d-flex justify-content-between border-bottom pb-2">
+          <span>Wheel Hub Polishing &amp; Rust Removal</span>
+          <span class="fw-bold text-warning">$15.00</span>
+        </div>
+        <div class="col-12 d-flex justify-content-between border-bottom pb-2">
+          <span>Battery Charge &amp; Health Analysis</span>
+          <span class="fw-bold text-warning">$20.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Fleet discounts info -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-5 text-center">
+      <div class="glass-panel p-5 d-inline-block w-100" style="max-width: 800px;">
+        <h4 class="fw-bold mb-3"><i class="fas fa-percent text-warning me-2"></i>Fleet Discounts Available</h4>
+        <p class="text-secondary text-sm m-0">If you operate a delivery network, transport company, or corporate passenger car fleet containing more than 5 vehicles, contact us for contractual discount plans saving up to 25% on annual maintenance expenses.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Schedule CTA -->
+  <section class="py-5 bg-dark text-white text-center">
+    <div class="container py-4">
+      <h3 class="text-white fw-bold mb-3">Keep Your Steering True and Secure</h3>
+      <p class="text-light opacity-80 mb-4">Book a standard or premium package service slot with us online.</p>
+      <a href="appointment.html" class="btn-premium px-5 py-3">Book Care Package</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <img src="images/logo.svg" alt="GripNova Logo" class="mb-3" height="40">
+          <p class="opacity-70 mt-3">High-end automotive workshop providing tyre replacements, 3D computer alignments, suspension repair, and battery checks.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="control-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="control-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="about.html">About GripNova</a></li>
+            <li class="mb-2"><a href="gallery.html">Service Gallery</a></li>
+            <li class="mb-2"><a href="pricing.html">Pricing Packages</a></li>
+            <li class="mb-2"><a href="testimonials.html">Testimonials</a></li>
+            <li class="mb-2"><a href="faq.html">FAQs</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="wheel-alignment.html">3D Wheel Alignment</a></li>
+            <li class="mb-2"><a href="services.html">Wheel Balancing</a></li>
+            <li class="mb-2"><a href="tyres.html">Tyre Installation</a></li>
+            <li class="mb-2"><a href="services.html">Brake Inspection</a></li>
+            <li class="mb-2"><a href="services.html">Suspension Tuning</a></li>
+            <li class="mb-2"><a href="services.html">Nitrogen Filling</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Working Hours</h5>
+          <ul class="list-unstyled opacity-80">
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Mon - Fri: 8:00 AM - 7:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sat: 9:00 AM - 5:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sun: Emergency Only</li>
+            <li class="mb-2"><i class="fas fa-phone-alt me-2 text-warning"></i>+1 (800) 555-GRIP</li>
+          </ul>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+        <p class="text-sm m-0 opacity-60">&copy; 2026 GripNova Tyre Center. All rights reserved.</p>
+        <p class="text-sm m-0 opacity-60"><a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+

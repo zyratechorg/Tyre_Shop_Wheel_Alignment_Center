@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GripNova - Home 2 - Elite Automotive Services</title>
+  
+  <meta name="description" content="Explore Premium Tyre Collections and computerized alignment pricing packages. High performance tyres for sports cars and luxury SUVs.">
+  <meta property="og:title" content="GripNova - Home 2 - Elite Automotive Services">
+  <meta property="og:description" content="Discover premium tyre brands and 3D wheel alignment packages at GripNova. Book a service package online.">
+
+  <!-- Core CDNs -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-xl navbar-grip">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="GripNova Logo" height="42">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GripNova</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip active" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="tyres.html">Tyres</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="wheel-alignment.html">Alignment</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero Slider -->
+  <section class="p-0">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80'); min-height: 100vh; background-size: cover; background-position: center; position: relative;">
+          <div class="hero-overlay" style="background: rgba(9, 13, 22, 0.7);"></div>
+          <div class="container hero-content d-flex align-items-center min-vh-100 position-relative" style="z-index: 2;">
+            <div class="col-lg-8 text-white text-start">
+              <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">HIGH-PERFORMANCE TUNING</span>
+              <h1 class="display-3 fw-bold mb-4 text-white">Luxury Sports Wheel Alignment</h1>
+              <p class="lead mb-4 text-light">Unmatched performance and high speed stability. Custom alignments built specifically for performance track cars and premium luxury sedans.</p>
+              <a href="wheel-alignment.html" class="btn-premium py-3 px-5">Learn Alignment Process</a>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-item" style="background-image: url('https://images.unsplash.com/photo-1611245801312-51a1d72b6679?auto=format&fit=crop&w=1920&q=80'); min-height: 100vh; background-size: cover; background-position: center; position: relative;">
+          <div class="hero-overlay" style="background: rgba(9, 13, 22, 0.7);"></div>
+          <div class="container hero-content d-flex align-items-center min-vh-100 position-relative" style="z-index: 2;">
+            <div class="col-lg-8 text-white text-start">
+              <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">ELITE STOCK</span>
+              <h1 class="display-3 fw-bold mb-4 text-white">Alloy Wheels &amp; Sports Rims</h1>
+              <p class="lead mb-4 text-light">Upgrade your vehicle's aesthetic with high-grade carbon and titanium composite alloys from brands that dominate the motor tracks.</p>
+              <a href="tyres.html" class="btn-premium py-3 px-5">View Alloy Collections</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Section 2: Wheel Alignment Process -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5 fade-up-element">
+        <span class="text-warning fw-bold text-uppercase">Precision</span>
+        <h2 class="display-5 fw-bold mt-2">Computerized 3D Alignment Process</h2>
+        <p class="text-muted">How we return your steering geometry to exact factory specifications.</p>
+      </div>
+      <div class="row g-4">
+        <!-- Step 1 -->
+        <div class="col-lg-3 col-md-6 zoom-in-element">
+          <div class="glass-panel step-card p-4 text-center h-100 border-top border-warning border-3">
+            <i class="fa-solid fa-crosshairs fa-2x text-warning mb-3"></i>
+            <h5 class="fw-bold mb-2">Geometric Scan</h5>
+            <p class="text-secondary text-sm">3D digital camera panels measure alignment deviations in Caster, Camber, and Toe.</p>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="col-lg-3 col-md-6 zoom-in-element">
+          <div class="glass-panel step-card p-4 text-center h-100 border-top border-warning border-3">
+            <i class="fa-solid fa-wrench fa-2x text-warning mb-3"></i>
+            <h5 class="fw-bold mb-2">Chassis Check</h5>
+            <p class="text-secondary text-sm">Our mechanical engineers inspect key suspension elements for wear and play.</p>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="col-lg-3 col-md-6 zoom-in-element">
+          <div class="glass-panel step-card p-4 text-center h-100 border-top border-warning border-3">
+            <i class="fa-solid fa-sliders fa-2x text-warning mb-3"></i>
+            <h5 class="fw-bold mb-2">Precision Tune</h5>
+            <p class="text-secondary text-sm">Suspension components are calibrated to standard manufacturer targets.</p>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="col-lg-3 col-md-6 zoom-in-element">
+          <div class="glass-panel step-card p-4 text-center h-100 border-top border-warning border-3">
+            <i class="fa-solid fa-road fa-2x text-warning mb-3"></i>
+            <h5 class="fw-bold mb-2">Road Test</h5>
+            <p class="text-secondary text-sm">Final active electronic confirmation of tracking stability and vehicle tracking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Featured Tyre Collections -->
+  <section class="py-5 bg-secondary-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="row align-items-center mb-5">
+        <div class="col-md-6 text-start fade-up-element">
+          <span class="text-warning fw-bold text-uppercase">Curated Ranges</span>
+          <h2 class="display-6 fw-bold">Tyre Category Masterclass</h2>
+        </div>
+        <div class="col-md-6 text-md-end fade-up-element">
+          <a href="tyres.html" class="btn-premium w-auto d-inline-flex">View All Tyres</a>
+        </div>
+      </div>
+      <div class="row g-4">
+        <!-- Collection 1 -->
+        <div class="col-md-6 reveal-left">
+          <div class="glass-panel overflow-hidden shadow h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=600&q=80" class="img-fluid workshop-img" alt="Ultra-Performance Sport Tyre">
+            <div class="p-4 d-flex flex-column justify-content-between flex-grow-1">
+              <div>
+                <h3 class="fw-bold text-dark-custom">Ultra-Performance Sport</h3>
+                <p class="text-secondary mt-2">Supercar tyres crafted for track velocity, tight cornering, and rapid acceleration response.</p>
+              </div>
+              <a href="tyres.html" class="text-warning fw-bold mt-3">Explore Range <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Collection 2 -->
+        <div class="col-md-6 reveal-right">
+          <div class="glass-panel overflow-hidden shadow h-100 d-flex flex-column">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=600&q=80" class="img-fluid workshop-img" alt="Luxury SUV All-Terrain Tyre">
+            <div class="p-4 d-flex flex-column justify-content-between flex-grow-1">
+              <div>
+                <h3 class="fw-bold text-dark-custom">Luxury SUV All-Terrain</h3>
+                <p class="text-secondary mt-2">Advanced heavy load treads ready for high speeds, highway comfort, and muddy pathways.</p>
+              </div>
+              <a href="tyres.html" class="text-warning fw-bold mt-3">Explore Range <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Pricing Plans -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5 fade-up-element">
+        <span class="text-warning fw-bold text-uppercase">Best Rates</span>
+        <h2 class="display-5 fw-bold mt-2">Transparent Pricing</h2>
+        <div class="mx-auto bg-warning" style="height: 3px; width: 60px;"></div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <!-- Basic -->
+        <div class="col-md-4 zoom-in-element">
+          <div class="glass-panel p-5 text-center h-100">
+            <h4 class="fw-bold">Basic Care</h4>
+            <div class="display-6 fw-bold text-warning my-3">$49</div>
+            <ul class="list-unstyled text-secondary mb-4">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Tyre Pressure Check</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Nitrogen Refill</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>4-Tyre Rotation</li>
+              <li class="mb-2 text-muted text-decoration-line-through">3D Laser Alignment</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-outline-premium w-100 mt-auto">Book Service</a>
+          </div>
+        </div>
+        <!-- Standard -->
+        <div class="col-md-4 zoom-in-element">
+          <div class="glass-panel p-5 text-center h-100 border-warning border border-2 shadow-lg">
+            <span class="badge bg-warning text-dark px-3 py-1 rounded-pill mb-3">RECOMMENDED</span>
+            <h4 class="fw-bold">Standard Alignment</h4>
+            <div class="display-6 fw-bold text-warning my-3">$89</div>
+            <ul class="list-unstyled text-secondary mb-4">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Computerized 3D Alignment</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Wheel Balancing (Front Pair)</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>4-Tyre Rotation</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Chassis Quality Test</li>
+            </ul>
+            <a href="appointment.html" class="btn-premium w-100 mt-auto">Book Service</a>
+          </div>
+        </div>
+        <!-- Premium -->
+        <div class="col-md-4 zoom-in-element">
+          <div class="glass-panel p-5 text-center h-100">
+            <h4 class="fw-bold">Premium Care</h4>
+            <div class="display-6 fw-bold text-warning my-3">$149</div>
+            <ul class="list-unstyled text-secondary mb-4">
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>All Standard alignment benefits</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Full 4-Wheel Balancing</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Brake Calliper Calibration</li>
+              <li class="mb-2"><i class="fas fa-check text-warning me-2"></i>Suspension Joint Greasing</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-outline-premium w-100 mt-auto">Book Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Workshop Gallery -->
+  <section class="py-5 bg-secondary-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5 fade-up-element">
+        <span class="text-warning fw-bold text-uppercase">Inside GripNova</span>
+        <h2 class="display-5 fw-bold">Our Service Workshop</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4 zoom-in-element">
+          <img src="https://images.unsplash.com/photo-1616788494707-ec28f08d05a1?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 shadow w-100 workshop-img" alt="Workshop bay layout">
+        </div>
+        <div class="col-md-4 zoom-in-element">
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 shadow w-100 workshop-img" alt="Wheel alignment machine diagnostic">
+        </div>
+        <div class="col-md-4 zoom-in-element">
+          <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 shadow w-100 workshop-img" alt="Mechanics balancing luxury wheels">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Contact CTA -->
+  <section class="py-5 bg-dark text-white text-center">
+    <div class="container py-5">
+      <h2 class="display-5 fw-bold text-white mb-4">Have Custom Fleet Inquiries?</h2>
+      <p class="lead text-light mb-5">We support commercial logistics transport, passenger bus networks, and delivery vehicle maintenance packages.</p>
+      <a href="contact.html" class="btn-premium px-5 py-3 fs-5">Contact Our Fleet Advisors</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <img src="images/logo.svg" alt="GripNova Logo" class="mb-3" height="40">
+          <p class="opacity-70 mt-3">High-end automotive workshop providing tyre replacements, 3D computer alignments, suspension repair, and battery checks.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="control-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="control-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="about.html">About GripNova</a></li>
+            <li class="mb-2"><a href="gallery.html">Service Gallery</a></li>
+            <li class="mb-2"><a href="pricing.html">Pricing Packages</a></li>
+            <li class="mb-2"><a href="testimonials.html">Testimonials</a></li>
+            <li class="mb-2"><a href="faq.html">FAQs</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="wheel-alignment.html">3D Wheel Alignment</a></li>
+            <li class="mb-2"><a href="services.html">Wheel Balancing</a></li>
+            <li class="mb-2"><a href="tyres.html">Tyre Installation</a></li>
+            <li class="mb-2"><a href="services.html">Brake Inspection</a></li>
+            <li class="mb-2"><a href="services.html">Suspension Tuning</a></li>
+            <li class="mb-2"><a href="services.html">Nitrogen Filling</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Working Hours</h5>
+          <ul class="list-unstyled opacity-80">
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Mon - Fri: 8:00 AM - 7:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sat: 9:00 AM - 5:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sun: Emergency Only</li>
+            <li class="mb-2"><i class="fas fa-phone-alt me-2 text-warning"></i>+1 (800) 555-GRIP</li>
+          </ul>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+        <p class="text-sm m-0 opacity-60">&copy; 2026 GripNova Tyre Center. All rights reserved.</p>
+        <p class="text-sm m-0 opacity-60"><a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+

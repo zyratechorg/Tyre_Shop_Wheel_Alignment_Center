@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GripNova - Services - Professional Tyre &amp; Wheel Care</title>
+
+  <!-- SEO Metadata -->
+  <meta name="description"
+    content="Explore our high-end automotive services including 3D wheel alignments, tyre replacements, nitro filling, brake checks, and suspension inspections.">
+  <meta property="og:title" content="GripNova - Our Services">
+  <meta property="og:description"
+    content="Computerized alignments and premium alloy wheel installations performed by OEM specialists.">
+
+  <!-- Core CDNs -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="navbar navbar-expand-xl navbar-grip">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.svg" alt="GripNova Logo" height="42">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">GripNova</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip active" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="tyres.html">Tyres</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="wheel-alignment.html">Alignment</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip" href="pricing.html">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-grip text-warning" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero Section -->
+  <section class="hero-wrapper"
+    style="background-image: url('https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=1920&q=80'); min-height: 50vh;">
+    <div class="hero-overlay" style="background: rgba(9, 13, 22, 0.75);"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center justify-content-center text-center py-5" style="min-height: 50vh;">
+        <div class="col-lg-8 text-white reveal-left">
+          <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb text-white-50 p-0 m-0 justify-content-center">
+              <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+              <li class="breadcrumb-item active text-warning" aria-current="page">Services</li>
+            </ol>
+          </nav>
+          <h1 class="display-4 fw-bold text-white mb-4">World-Class Wheel &amp; Tyre Services</h1>
+          <p class="lead mb-4 text-light opacity-90">From computerized laser wheel alignments to high-performance tyre
+            fits, our certified engineers return your ride to factory specifications.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <a href="appointment.html" class="btn-premium py-3 px-5">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: All Services -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="text-center mb-5 fade-up-element">
+        <span class="text-warning fw-bold text-uppercase tracking-wider">OUR SPECIALITIES</span>
+        <h2 class="display-5 fw-bold mt-2">Comprehensive Automotive Care</h2>
+        <div class="mx-auto bg-warning mt-3" style="height: 3px; width: 60px;"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Wheel Alignment -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-crosshairs text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">3D Wheel Alignment</h4>
+              <p class="text-secondary text-sm">Precision alignment correction for toe, camber, and caster using 3D
+                computerized cameras.</p>
+            </div>
+            <a href="wheel-alignment.html" class="text-warning fw-bold mt-3">Read Details <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 2. Wheel Balancing -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-circle-notch text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Wheel Balancing</h4>
+              <p class="text-secondary text-sm">Eliminate high-speed wheel vibration and ensure smooth rolling with
+                computerized spin balancing.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 3. Tyre Replacement -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-dot-circle text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Tyre Replacement</h4>
+              <p class="text-secondary text-sm">Premium tyre mounting, replacement, and validation for luxury and sports
+                passenger vehicles.</p>
+            </div>
+            <a href="tyres.html" class="text-warning fw-bold mt-3">Browse Inventory <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 4. Tyre Rotation -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-sync text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Tyre Rotation</h4>
+              <p class="text-secondary text-sm">Regular rotation patterns to optimize tread life and preserve even
+                traction across all axels.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 5. Puncture Repair -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-tools text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Puncture Repair</h4>
+              <p class="text-secondary text-sm">Safe, permanent tubeless tyre puncture sealing and internal vulcanized
+                patch repairs.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 6. Nitrogen Filling -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-wind text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Nitrogen Filling</h4>
+              <p class="text-secondary text-sm">Fill with pure dry nitrogen for stable tyre pressure, better fuel
+                economy, and cooler tyre runs.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 7. Suspension Check -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-car text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Suspension Inspection</h4>
+              <p class="text-secondary text-sm">Inspection of joints, bushings, struts, and dampers to secure high
+                precision alignment settings.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 8. Battery Replacement -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-battery-full text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Battery Replacement</h4>
+              <p class="text-secondary text-sm">Diagnostics for electrical output charge and installation of premium
+                heavy-duty brand batteries.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 9. Brake Inspection -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-gauge-simple-high text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Brake Service</h4>
+              <p class="text-secondary text-sm">Brake pad changes, calliper tuning, fluid bleed, and rotor grinding to
+                secure performance braking.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- 10. Alloy Wheel Installation -->
+        <div class="col-lg-4 col-md-6 zoom-in-element">
+          <div
+            class="glass-panel p-4 h-100 border-top border-warning border-3 d-flex flex-column justify-content-between">
+            <div>
+              <i class="fas fa-wrench text-warning fa-2x mb-3"></i>
+              <h4 class="fw-bold mb-2">Alloy Installation</h4>
+              <p class="text-secondary text-sm">Mount lightweight custom alloy wheels to upgrade aesthetic style and
+                heat dissipation.</p>
+            </div>
+            <a href="appointment.html" class="text-warning fw-bold mt-3">Book Service <i
+                class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Service Process -->
+  <section class="py-5 bg-secondary-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <!-- Left Side Process Timeline -->
+        <div class="col-lg-6 mb-5 mb-lg-0 reveal-left">
+          <span class="text-warning fw-bold text-uppercase tracking-wider">OUR PROCESS</span>
+          <h2 class="display-5 fw-bold mt-2 mb-4">Precision Step-By-Step Workflow</h2>
+
+          <div class="mb-4">
+            <div class="d-flex gap-3 align-items-start mb-4">
+              <div class="badge bg-warning text-dark p-2 rounded-circle mt-1"
+                style="width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                1</div>
+              <div>
+                <h5 class="fw-bold mb-1 text-dark-custom">Digital Inspection</h5>
+                <p class="text-secondary text-sm m-0">Laser sensors scan the vehicle chassis, identifying pressure and
+                  alignment drops.</p>
+              </div>
+            </div>
+            <div class="d-flex gap-3 align-items-start mb-4">
+              <div class="badge bg-warning text-dark p-2 rounded-circle mt-1"
+                style="width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                2</div>
+              <div>
+                <h5 class="fw-bold mb-1 text-dark-custom">Precision Adjustments</h5>
+                <p class="text-secondary text-sm m-0">OEM factory values are applied to return steering angles to
+                  absolute factory bounds.</p>
+              </div>
+            </div>
+            <div class="d-flex gap-3 align-items-start">
+              <div class="badge bg-warning text-dark p-2 rounded-circle mt-1"
+                style="width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                3</div>
+              <div>
+                <h5 class="fw-bold mb-1 text-dark-custom">Verification Test</h5>
+                <p class="text-secondary text-sm m-0">We perform speed calibration tests to verify suspension control
+                  before delivery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="col-lg-6 reveal-right">
+          <img src="https://images.pexels.com/photos/7019609/pexels-photo-7019609.jpeg"
+            alt="Precision computer alignment sensor"
+            class="img-fluid rounded-4 shadow-lg border w-100 object-fit-cover" style="height: 480px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Featured Service Center -->
+  <section class="py-5 bg-light-custom text-dark-custom">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <!-- Center Image -->
+        <div class="col-lg-6 order-2 order-lg-1 reveal-left">
+          <img src="https://images.unsplash.com/photo-1616788494707-ec28f08d05a1?auto=format&fit=crop&w=800&q=80"
+            alt="Mercedes AMG GT bay" class="img-fluid rounded-4 shadow-lg border w-100 object-fit-cover"
+            style="height: 450px;">
+        </div>
+
+        <!-- Showcase content -->
+        <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0 reveal-right">
+          <span class="text-warning fw-bold text-uppercase tracking-wider">FEATURED SERVICE CENTER</span>
+          <h2 class="display-5 fw-bold mt-2 mb-4">State-Of-The-Art Equipment</h2>
+          <p class="text-secondary mb-4">Our mechanics utilize high-end computer diagnostic units that connect directly
+            to your vehicle's ECU to check electronic stability components.</p>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="glass-panel p-4 h-100">
+                <i class="fas fa-microchip text-warning fa-2x mb-3"></i>
+                <h5 class="fw-bold mb-2 text-dark-custom">3D Digital Rigs</h5>
+                <p class="text-secondary text-sm m-0">No mechanical guesswork. Fully digital tracking systems.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="glass-panel p-4 h-100">
+                <i class="fas fa-sliders-h text-warning fa-2x mb-3"></i>
+                <h5 class="fw-bold mb-2 text-dark-custom">Calibration Benches</h5>
+                <p class="text-secondary text-sm m-0">OEM certified benches built for sports models and SUVs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Book Appointment CTA -->
+  <section class="py-5 bg-dark text-white position-relative overflow-hidden"
+    style="background-image: url('https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+    <div class="hero-overlay" style="background: rgba(9, 13, 22, 0.85);"></div>
+    <div class="container py-5 hero-content position-relative" style="z-index: 2;">
+      <div class="row align-items-center">
+        <!-- Left details -->
+        <div class="col-lg-7 text-start reveal-left">
+          <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">RESERVE SLOT</span>
+          <h2 class="display-5 fw-bold text-white mb-4">Book Your Precision Tune Instantly</h2>
+          <p class="lead text-light mb-4">Avoid waiting lines. Set up your appointment online and let our engineers take
+            care of your alignment check and tire balancing.</p>
+
+          <div class="row g-3 text-sm text-light-50 mb-4">
+            <div class="col-sm-6"><i class="fas fa-phone-alt text-warning me-2"></i><strong>Hotline:</strong> +1 (800)
+              555-GRIP</div>
+            <div class="col-sm-6"><i class="far fa-clock text-warning me-2"></i><strong>Mon - Sat:</strong> 8 AM - 7 PM
+            </div>
+            <div class="col-sm-6"><i class="fas fa-shield-alt text-warning me-2"></i><strong>OEM Spec Guarantee</strong>
+            </div>
+            <div class="col-sm-6"><i class="fas fa-ambulance text-warning me-2"></i><strong>24/7 Roadside
+                Punctures</strong></div>
+          </div>
+
+          <a href="appointment.html" class="btn-premium px-5 py-3 fs-5">Book Appointment Now</a>
+        </div>
+
+        <!-- Right side hours card -->
+        <div class="col-lg-5 mt-5 mt-lg-0 reveal-right">
+          <div class="glass-panel p-5 text-white">
+            <h4 class="fw-bold mb-4 text-center border-bottom border-secondary pb-3">Operational Hours</h4>
+            <ul class="list-unstyled mb-0">
+              <li class="d-flex justify-content-between mb-3">
+                <span class="text-light-50">Monday - Friday</span>
+                <span class="fw-bold">8:00 AM - 7:00 PM</span>
+              </li>
+              <li class="d-flex justify-content-between mb-3">
+                <span class="text-light-50">Saturday</span>
+                <span class="fw-bold">9:00 AM - 5:00 PM</span>
+              </li>
+              <li class="d-flex justify-content-between mb-4">
+                <span class="text-light-50">Sunday</span>
+                <span class="fw-bold text-warning">Emergency Calls Only</span>
+              </li>
+            </ul>
+            <div class="text-center pt-3 border-top border-secondary">
+              <small class="text-light-50">Emergency support: +1 (800) 555-9111</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-3 col-md-6">
+          <img src="images/logo.svg" alt="GripNova Logo" class="mb-3" height="40">
+          <p class="opacity-70 mt-3">High-end automotive workshop providing tyre replacements, 3D computer alignments,
+            suspension repair, and battery checks.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="control-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="control-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="control-btn"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="about.html">About GripNova</a></li>
+            <li class="mb-2"><a href="gallery.html">Service Gallery</a></li>
+            <li class="mb-2"><a href="pricing.html">Pricing Packages</a></li>
+            <li class="mb-2"><a href="testimonials.html">Testimonials</a></li>
+            <li class="mb-2"><a href="faq.html">FAQs</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Services</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="wheel-alignment.html">3D Wheel Alignment</a></li>
+            <li class="mb-2"><a href="services.html">Wheel Balancing</a></li>
+            <li class="mb-2"><a href="tyres.html">Tyre Installation</a></li>
+            <li class="mb-2"><a href="services.html">Brake Inspection</a></li>
+            <li class="mb-2"><a href="services.html">Suspension Tuning</a></li>
+            <li class="mb-2"><a href="services.html">Nitrogen Filling</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Working Hours</h5>
+          <ul class="list-unstyled opacity-80">
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Mon - Fri: 8:00 AM - 7:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sat: 9:00 AM - 5:00 PM</li>
+            <li class="mb-2"><i class="far fa-clock me-2"></i>Sun: Emergency Only</li>
+            <li class="mb-2"><i class="fas fa-phone-alt me-2 text-warning"></i>+1 (800) 555-GRIP</li>
+          </ul>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+        <p class="text-sm m-0 opacity-60">&copy; 2026 GripNova Tyre Center. All rights reserved.</p>
+        <p class="text-sm m-0 opacity-60"><a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
