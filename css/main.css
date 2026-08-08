@@ -53,11 +53,64 @@
   --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
 }
 
+[data-theme="dark"] .accordion-button::after {
+  filter: invert(1) brightness(2);
+}
+
+[data-theme="dark"] .form-control, 
+[data-theme="dark"] .form-select {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .form-control::placeholder {
+  color: #94a3b8 !important;
+  opacity: 1;
+}
+
+[data-theme="dark"] .auth-input-group > i,
+[data-theme="dark"] .password-toggle {
+  color: #94a3b8 !important;
+}
+
+/* Mobile Menu Offcanvas Dark Mode & Spacing */
+[data-theme="dark"] .offcanvas {
+  background-color: #090d16 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .offcanvas-header .btn-close,
+[data-theme="dark"] .navbar-toggler-icon {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Fix Nav Link Hover Visibility in Dark Mode */
+[data-theme="dark"] .nav-link-grip:hover,
+[data-theme="dark"] .nav-link-grip.active {
+  color: var(--accent-color) !important;
+}
+
+.offcanvas-body .d-flex.align-items-center {
+  margin-top: 3rem !important;
+}
+
+@media (min-width: 992px) {
+  .offcanvas-body .d-flex.align-items-center {
+    margin-top: 0 !important;
+  }
+}
+
 /* Base Styles */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+.bg-tertiary {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
 }
 
 html, body {
@@ -72,6 +125,7 @@ body {
   color: var(--text-primary);
   transition: background-color 0.3s ease, color 0.3s ease;
   line-height: 1.6;
+  padding-top: 74px;
 }
 
 section, header, footer {
@@ -112,7 +166,7 @@ a {
 
 /* Sticky Header Styling */
 .navbar-grip {
-  position: sticky;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -345,13 +399,20 @@ a {
 .gradient-border-card, .glass-panel {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: start;
 }
 
 .gradient-border-card .fa-3x, .glass-panel .fa-2x {
-  margin-left: 0;
-  margin-right: auto;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: block;
+  align-self: center;
+}
+
+.gradient-border-card h1, .gradient-border-card h2, .gradient-border-card h3, .gradient-border-card h4, .gradient-border-card h5, .gradient-border-card h6,
+.glass-panel h1, .glass-panel h2, .glass-panel h3, .glass-panel h4, .glass-panel h5, .glass-panel h6 {
+  text-align: center !important;
+  align-self: center;
+  width: 100%;
 }
 
 .horizontal-aligned-row {
@@ -431,7 +492,7 @@ ul.list-unstyled li i, ul.list-unstyled li svg {
 .counter-num {
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 3.5rem;
+  font-size: clamp(1.5rem, 4vw + 0.5rem, 3.5rem);
   background: var(--gradient-accent);
   -webkit-background-clip: text;
   background-clip: text;
@@ -606,10 +667,19 @@ footer a:hover {
   cursor: pointer;
   align-items: center !important;
   text-align: center !important;
+  padding: 1rem !important;
+}
+
+@media (min-width: 768px) {
+  .brand-card {
+    padding: 1.5rem !important;
+  }
 }
 
 .brand-card h4 {
   transition: var(--transition-smooth);
+  font-size: clamp(0.85rem, 3.5vw, 1.25rem);
+  word-break: break-word;
 }
 
 .brand-card:hover {
@@ -703,9 +773,7 @@ footer a:hover {
   object-fit: cover;
   object-position: center;
 }
-
-
-
-
-
-
+/* Custom Select Dropdown Arrow for Dark Backgrounds */
+.form-select.bg-dark {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}

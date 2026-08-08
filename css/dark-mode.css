@@ -21,12 +21,17 @@
 
 [data-theme="dark"] .btn-outline-premium:hover {
   background: #ffffff;
-  color: #090d16;
+  color: #090d16 !important;
 }
 
-[data-theme="dark"] .navbar-grip .navbar-brand,
-[data-theme="dark"] footer img[alt*="Logo"] {
-  filter: brightness(0) invert(1);
+[data-theme="dark"] .navbar-brand img {
+  content: url("../images/logo-dark.svg");
+  height: 42px;
+  width: auto;
+}
+[data-theme="dark"] footer img[alt*="Logo"],
+[data-theme="dark"] .auth-card img[alt*="Logo"] {
+  content: url("../images/logo-dark.svg");
 }
 
 [data-theme="dark"] .bg-light-custom {
@@ -43,4 +48,12 @@
 
 [data-theme="dark"] .btn-premium::before {
   background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
+}
+
+[data-theme="dark"] .text-muted {
+  color: var(--text-muted) !important;
+}
+
+[data-theme="dark"] .text-secondary {
+  color: var(--text-secondary) !important;
 }

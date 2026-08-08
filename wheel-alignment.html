@@ -38,7 +38,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
-          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
             <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
@@ -49,9 +49,9 @@
             <li class="nav-item"><a class="nav-link nav-link-grip" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
             <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
             <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
-            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
           </div>
         </div>
       </div>
@@ -62,10 +62,10 @@
   <section class="page-header">
     <div class="container">
       <h1 class="display-4 fw-bold text-white mb-2">3D Wheel Alignment</h1>
+      <p class="lead text-white-50 mx-auto mb-4" style="max-width: 600px;">Experience precision handling, improved fuel efficiency, and extended tyre lifespan with our state-of-the-art 3D laser alignment technology.</p>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb justify-content-center text-white-50">
-          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
-          <li class="breadcrumb-item active text-warning" aria-current="page">Wheel Alignment</li>
+          <li class="breadcrumb-item active text-warning" aria-current="page">3D Wheel Alignment</li>
         </ol>
       </nav>
     </div>
@@ -84,13 +84,13 @@
 
           <div class="row g-3 mt-4">
             <div class="col-6">
-              <div class="p-3 border rounded-3 bg-tertiary">
+              <div class="p-3 border rounded-3 bg-tertiary h-100">
                 <h6 class="fw-bold text-danger"><i class="fas fa-times-circle me-2"></i>Bad Alignment</h6>
                 <p class="text-secondary text-xs m-0">Tread wears down in under 15,000 km. Decreased fuel mileage.</p>
               </div>
             </div>
             <div class="col-6">
-              <div class="p-3 border border-success rounded-3 bg-tertiary">
+              <div class="p-3 border border-success rounded-3 bg-tertiary h-100">
                 <h6 class="fw-bold text-success"><i class="fas fa-check-circle me-2"></i>Calibrated Alignment</h6>
                 <p class="text-secondary text-xs m-0">Smooth driving, balanced tyre contact patch, 40,000 km+ tyre
                   lifespan.</p>
@@ -115,7 +115,7 @@
       <div class="row g-4">
         <!-- Tech Box 1 -->
         <div class="col-md-4">
-          <div class="glass-panel p-4 text-center">
+          <div class="glass-panel p-4 text-center align-items-center">
             <i class="fas fa-camera fa-2x text-warning mb-3"></i>
             <h5 class="fw-bold">HD Sensor Clamps</h5>
             <p class="text-secondary text-sm">Non-contact clamps connect directly to rims without metal scratching risk.
@@ -124,7 +124,7 @@
         </div>
         <!-- Tech Box 2 -->
         <div class="col-md-4">
-          <div class="glass-panel p-4 text-center">
+          <div class="glass-panel p-4 text-center align-items-center">
             <i class="fas fa-calculator fa-2x text-warning mb-3"></i>
             <h5 class="fw-bold">Database Profiles</h5>
             <p class="text-secondary text-sm">Contains target manufacturer alignments for over 20,000 global vehicles.
@@ -133,7 +133,7 @@
         </div>
         <!-- Tech Box 3 -->
         <div class="col-md-4">
-          <div class="glass-panel p-4 text-center">
+          <div class="glass-panel p-4 text-center align-items-center">
             <i class="fas fa-chart-line fa-2x text-warning mb-3"></i>
             <h5 class="fw-bold">Real-time Graphs</h5>
             <p class="text-secondary text-sm">Provides detailed printouts of before and after suspension alignments.</p>
@@ -155,12 +155,27 @@
           <span class="text-warning fw-bold text-uppercase">ADVANTAGES</span>
           <h2 class="display-6 fw-bold mt-2">Why align your chassis?</h2>
           <ul class="list-unstyled mt-4 text-secondary">
-            <li class="mb-3"><i class="fas fa-check text-warning me-2"></i><strong>Reduce Fuel Burn:</strong> Lower
-              rolling resistance saves gas and battery charge.</li>
-            <li class="mb-3"><i class="fas fa-check text-warning me-2"></i><strong>Restore Steering Stability:</strong>
-              Hands-off straight highway cruising.</li>
-            <li class="mb-3"><i class="fas fa-check text-warning me-2"></i><strong>Protect Suspension Parts:</strong>
-              Prevents premature wear on ball joints and bearings.</li>
+            <li class="mb-3 align-items-start">
+              <i class="fas fa-check text-warning me-2 mt-1"></i>
+              <div class="d-flex flex-column">
+                <strong>Reduce Fuel Burn:</strong>
+                <span class="mt-1">Lower rolling resistance saves gas and battery charge.</span>
+              </div>
+            </li>
+            <li class="mb-3 align-items-start">
+              <i class="fas fa-check text-warning me-2 mt-1"></i>
+              <div class="d-flex flex-column">
+                <strong>Restore Steering Stability:</strong>
+                <span class="mt-1">Hands-off straight highway cruising.</span>
+              </div>
+            </li>
+            <li class="mb-3 align-items-start">
+              <i class="fas fa-check text-warning me-2 mt-1"></i>
+              <div class="d-flex flex-column">
+                <strong>Protect Suspension Parts:</strong>
+                <span class="mt-1">Prevents premature wear on ball joints and bearings.</span>
+              </div>
+            </li>
           </ul>
         </div>
       </div>

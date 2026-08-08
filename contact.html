@@ -34,7 +34,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
-          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
             <li class="nav-item"><a class="nav-link nav-link-grip" href="index.html">Home 1</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
@@ -45,9 +45,9 @@
             <li class="nav-item"><a class="nav-link nav-link-grip active text-warning" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
             <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
             <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
-            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
           </div>
         </div>
       </div>
@@ -58,9 +58,9 @@
   <section class="page-header">
     <div class="container">
       <h1 class="display-4 fw-bold text-white mb-2">Contact Us</h1>
+      <p class="lead text-white-50 mx-auto mb-4" style="max-width: 600px;">Get in touch with our expert technicians. We're here to answer any questions about our tyre services, scheduling, and custom wheel alignments.</p>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb justify-content-center text-white-50">
-          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
           <li class="breadcrumb-item active text-warning" aria-current="page">Contact</li>
         </ol>
       </nav>
@@ -72,7 +72,7 @@
     <div class="container py-4">
       <div class="row g-4 text-center">
         <!-- Address -->
-        <div class="col-md-3">
+        <div class="col-md-6 col-lg-3">
           <div class="glass-panel p-4 h-100">
             <i class="fas fa-map-marker-alt text-warning fa-2x mb-3"></i>
             <h5 class="fw-bold">Workshop Address</h5>
@@ -80,7 +80,7 @@
           </div>
         </div>
         <!-- Hours -->
-        <div class="col-md-3">
+        <div class="col-md-6 col-lg-3">
           <div class="glass-panel p-4 h-100">
             <i class="fas fa-clock text-warning fa-2x mb-3"></i>
             <h5 class="fw-bold">Working Hours</h5>
@@ -88,7 +88,7 @@
           </div>
         </div>
         <!-- Phone & WhatsApp -->
-        <div class="col-md-3">
+        <div class="col-md-6 col-lg-3">
           <div class="glass-panel p-4 h-100">
             <i class="fas fa-phone-alt text-warning fa-2x mb-3"></i>
             <h5 class="fw-bold">Phone &amp; WhatsApp</h5>
@@ -96,7 +96,7 @@
           </div>
         </div>
         <!-- Email -->
-        <div class="col-md-3">
+        <div class="col-md-6 col-lg-3">
           <div class="glass-panel p-4 h-100">
             <i class="fas fa-envelope text-warning fa-2x mb-3"></i>
             <h5 class="fw-bold">Email Desk</h5>
@@ -119,18 +119,18 @@
     <div class="container py-4 mx-auto" style="max-width: 700px;">
       <div class="glass-panel p-5">
         <h3 class="fw-bold text-center mb-4">Send a Message</h3>
-        <form>
+        <form class="w-100">
           <div class="mb-3">
             <label class="form-label text-sm fw-bold">Full Name</label>
-            <input type="text" class="form-control bg-tertiary border p-3" required>
+            <input type="text" class="form-control bg-tertiary border p-3 w-100" required>
           </div>
           <div class="mb-3">
             <label class="form-label text-sm fw-bold">Email Address</label>
-            <input type="email" class="form-control bg-tertiary border p-3" required>
+            <input type="email" class="form-control bg-tertiary border p-3 w-100" required>
           </div>
           <div class="mb-4">
             <label class="form-label text-sm fw-bold">Message Details</label>
-            <textarea class="form-control bg-tertiary border p-3" rows="4" required></textarea>
+            <textarea class="form-control bg-tertiary border p-3 w-100" rows="4" required></textarea>
           </div>
           <button type="submit" class="btn-premium w-100 py-3">Submit Query</button>
         </form>
@@ -143,7 +143,7 @@
     <div class="container py-4">
       <h3 class="text-white fw-bold mb-2">Need Immediate Roadside Assistance?</h3>
       <p class="text-light opacity-80 text-sm mb-4">Call our emergency recovery truck coordinator immediately for mobile puncture repairs.</p>
-      <div class="fs-4 fw-bold text-warning">+1 (800) 555-9111</div>
+      <div class="fs-4 fw-bold text-warning"><i class="fas fa-phone-alt me-2"></i>+1 (800) 555-9111</div>
     </div>
   </section>
 

@@ -46,7 +46,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
-          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
             <li class="nav-item"><a class="nav-link nav-link-grip active" href="index.html">Home 1</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="home-2.html">Home 2</a></li>
             <li class="nav-item"><a class="nav-link nav-link-grip" href="about.html">About Us</a></li>
@@ -57,9 +57,9 @@
             <li class="nav-item"><a class="nav-link nav-link-grip" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
             <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
             <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
-            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
           </div>
         </div>
       </div>
@@ -129,9 +129,9 @@
         <h2 class="display-5 fw-bold mt-2">World-Class Wheel &amp; Tyre Services</h2>
         <div class="mx-auto bg-warning" style="height: 3px; width: 60px;"></div>
       </div>
-      <div class="row g-4">
+      <div class="row g-4 justify-content-center">
         <!-- Service Card 1 -->
-        <div class="col-md-4 zoom-in-element">
+        <div class="col-md-6 col-lg-4 zoom-in-element">
           <div class="gradient-border-card specialities-card text-center h-100">
             <div class="mb-4 text-warning">
               <i class="fa-solid fa-gauge-high fa-3x"></i>
@@ -144,7 +144,7 @@
           </div>
         </div>
         <!-- Service Card 2 -->
-        <div class="col-md-4 zoom-in-element">
+        <div class="col-md-6 col-lg-4 zoom-in-element">
           <div class="gradient-border-card specialities-card text-center h-100">
             <div class="mb-4 text-warning">
               <i class="fa-solid fa-circle-notch fa-3x"></i>
@@ -157,7 +157,7 @@
           </div>
         </div>
         <!-- Service Card 3 -->
-        <div class="col-md-4 zoom-in-element">
+        <div class="col-md-6 col-lg-4 zoom-in-element">
           <div class="gradient-border-card specialities-card text-center h-100">
             <div class="mb-4 text-warning">
               <i class="fa-solid fa-screwdriver-wrench fa-3x"></i>
@@ -315,7 +315,7 @@
               </div>
             </li>
           </ul>
-          <a href="wheel-alignment.html" class="btn-premium py-3 px-4">View Alignment Specs</a>
+          <a href="wheel-alignment.html" class="btn-premium">View Alignment Specs</a>
         </div>
         <div class="col-lg-6 order-1 order-lg-2 reveal-right">
           <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80"
@@ -332,49 +332,64 @@
         <span class="text-warning fw-bold text-uppercase">REVIEWS</span>
         <h2 class="display-5 fw-bold">Testimonials</h2>
       </div>
-      <div class="row g-4">
+      <div class="row g-4 justify-content-center">
         <!-- Review 1 -->
-        <div class="col-md-4 fade-up-element">
+        <div class="col-md-6 col-lg-4 fade-up-element">
           <div class="glass-panel p-5 text-start h-100">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star"></i>
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <i class="fas fa-quote-right fa-2x text-muted opacity-25"></i>
             </div>
             <p class="text-secondary italic mb-4">"The 3D alignment machine here is incredibly accurate. Corrected a
               persistent pull to the left that other shops couldn't fix."</p>
-            <div class="d-flex align-items-center gap-3">
-              <div class="fw-bold">Marcus Thorne</div>
-              <div class="text-muted text-sm">Porsche 911 Owner</div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Thorne" class="rounded-circle border border-2 border-warning" width="50" height="50" style="object-fit: cover;">
+              <div class="d-flex flex-column justify-content-center">
+                <div class="fw-bold">Marcus Thorne</div>
+                <div class="text-muted small">Porsche 911 Owner</div>
+              </div>
             </div>
           </div>
         </div>
         <!-- Review 2 -->
-        <div class="col-md-4 fade-up-element">
+        <div class="col-md-6 col-lg-4 fade-up-element">
           <div class="glass-panel p-5 text-start h-100">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star"></i>
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <i class="fas fa-quote-right fa-2x text-muted opacity-25"></i>
             </div>
             <p class="text-secondary italic mb-4">"Excellent inventory of premium Michelin tyres. Fast fitting, wheel
               balancing, and outstanding service lounge experience."</p>
-            <div class="d-flex align-items-center gap-3">
-              <div class="fw-bold">Selena Rodriguez</div>
-              <div class="text-muted text-sm">Audi Q7 Owner</div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Selena Rodriguez" class="rounded-circle border border-2 border-warning" width="50" height="50" style="object-fit: cover;">
+              <div class="d-flex flex-column justify-content-center">
+                <div class="fw-bold">Selena Rodriguez</div>
+                <div class="text-muted small">Audi Q7 Owner</div>
+              </div>
             </div>
           </div>
         </div>
         <!-- Review 3 -->
-        <div class="col-md-4 fade-up-element">
+        <div class="col-md-6 col-lg-4 fade-up-element">
           <div class="glass-panel p-5 text-start h-100">
-            <div class="text-warning mb-3">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                class="fas fa-star"></i><i class="fas fa-star"></i>
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <div class="text-warning">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <i class="fas fa-quote-right fa-2x text-muted opacity-25"></i>
             </div>
             <p class="text-secondary italic mb-4">"Professional mechanical diagnosis, nitrogen filling, and clear
               pricing structure. Highly recommended tyre shop!"</p>
-            <div class="d-flex align-items-center gap-3">
-              <div class="fw-bold">Dr. Ryan Chen</div>
-              <div class="text-muted text-sm">Tesla Model S Owner</div>
+            <div class="d-flex align-items-center gap-3 mt-auto">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Dr. Ryan Chen" class="rounded-circle border border-2 border-warning" width="50" height="50" style="object-fit: cover;">
+              <div class="d-flex flex-column justify-content-center">
+                <div class="fw-bold">Dr. Ryan Chen</div>
+                <div class="text-muted small">Tesla Model S Owner</div>
+              </div>
             </div>
           </div>
         </div>
