@@ -40,7 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // RTL Toggle
   const rtlToggle = document.getElementById("rtl-toggle");
-  const rtlStyleLink = document.getElementById("rtl-style");
   if (rtlToggle) {
     const isRtl = localStorage.getItem("rtl") === "true";
     setRtlMode(isRtl);
@@ -56,12 +55,10 @@ document.addEventListener("DOMContentLoaded", () => {
       document.documentElement.setAttribute("dir", "rtl");
       document.documentElement.setAttribute("lang", "ar");
       localStorage.setItem("rtl", "true");
-      if (rtlStyleLink) rtlStyleLink.removeAttribute("disabled");
     } else {
       document.documentElement.removeAttribute("dir");
       document.documentElement.setAttribute("lang", "en");
       localStorage.setItem("rtl", "false");
-      if (rtlStyleLink) rtlStyleLink.setAttribute("disabled", "true");
     }
   }
 

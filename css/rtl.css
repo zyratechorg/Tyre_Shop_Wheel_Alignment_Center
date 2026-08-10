@@ -82,20 +82,6 @@
   object-position: right center;
 }
 
-/* Fix Header Alignment in RTL */
-[dir="rtl"] .navbar > .container {
-  flex-direction: row-reverse;
-}
-
-@media (min-width: 1200px) {
-  [dir="rtl"] .navbar-expand-xl .offcanvas-body {
-    flex-direction: row-reverse;
-  }
-}
-
-[dir="rtl"] .navbar .d-flex.align-items-center {
-  flex-direction: row-reverse;
-}
 
 /* Fix Auth Inputs in RTL */
 [dir="rtl"] .auth-input-group > i {
@@ -122,4 +108,34 @@
 
 [dir="rtl"] .auth-card .d-flex.justify-content-between {
   flex-direction: row-reverse;
+}
+
+/* Fix Accordion alignment and arrow placement in RTL */
+[dir="rtl"] .accordion-button {
+  text-align: right !important;
+}
+
+[dir="rtl"] .accordion-button::after {
+  margin-right: auto !important;
+  margin-left: 0 !important;
+}
+
+/* Flip phone icons for proper RTL direction */
+[dir="rtl"] .fa-phone,
+[dir="rtl"] .fa-phone-alt,
+[dir="rtl"] .fa-phone-volume {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+/* Fix Auth page Theme/RTL toggles in RTL mode */
+[dir="rtl"] .auth-theme-toggle {
+  right: auto !important;
+  left: 30px !important;
+}
+
+@media (max-width: 991px) {
+  [dir="rtl"] .auth-theme-toggle {
+    left: auto !important;
+  }
 }

@@ -15,7 +15,7 @@
   <!-- Custom Stylesheets -->
   <link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/dark-mode.css">
-  <link id="rtl-style" rel="stylesheet" href="css/rtl.css" disabled>
+  <link id="rtl-style" rel="stylesheet" href="css/rtl.css">
 </head>
 <body>
 
@@ -45,9 +45,9 @@
             <li class="nav-item"><a class="nav-link nav-link-grip" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
-            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
             <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
             <button class="control-btn" id="rtl-toggle" aria-label="Toggle RTL"><i class="fas fa-exchange-alt"></i></button>
+            <a href="signup.html" class="btn-premium px-4 py-2 text-white">Sign Up</a>
           </div>
         </div>
       </div>
@@ -59,11 +59,7 @@
     <div class="container">
       <h1 class="display-4 fw-bold text-white mb-2">Service Pricing</h1>
       <p class="lead text-white-50 mx-auto mb-4" style="max-width: 600px;">Transparent, competitive pricing on all our premium tyre fitting, balancing, and advanced 3D alignment services.</p>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb justify-content-center text-white-50">
-          <li class="breadcrumb-item active text-warning" aria-current="page">Pricing</li>
-        </ol>
-      </nav>
+
     </div>
   </section>
 
@@ -193,10 +189,17 @@
 
   <!-- Section 4: Fleet discounts info -->
   <section class="py-5 bg-light-custom text-dark-custom">
-    <div class="container py-5 text-center">
-      <div class="glass-panel p-5 d-inline-block w-100" style="max-width: 800px;">
-        <h4 class="fw-bold mb-3"><i class="fas fa-percent text-warning mx-2"></i>Fleet Discounts Available</h4>
-        <p class="text-secondary text-sm m-0">If you operate a delivery network, transport company, or corporate passenger car fleet containing more than 5 vehicles, contact us for contractual discount plans saving up to 25% on annual maintenance expenses.</p>
+    <div class="container py-5">
+      <div class="glass-panel p-0 overflow-hidden mx-auto shadow-sm" style="max-width: 900px;">
+        <div class="row g-0 align-items-center">
+          <div class="col-md-5">
+            <img src="images/fleet_discount.png" alt="Fleet Cars and Vans" class="img-fluid w-100 h-100 object-fit-cover" style="min-height: 250px;">
+          </div>
+          <div class="col-md-7 p-5">
+            <h4 class="fw-bold mb-3"><i class="fas fa-percent text-warning me-2"></i>Fleet Discounts Available</h4>
+            <p class="text-secondary text-sm m-0">If you operate a delivery network, transport company, or corporate passenger car fleet containing more than 5 vehicles, contact us for contractual discount plans saving up to 25% on annual maintenance expenses.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -214,8 +217,8 @@
   <footer>
     <div class="container">
       <div class="row g-4 mb-5">
-        <div class="col-lg-3 col-md-6">
-          <img src="images/logo.svg" alt="GripNova Logo" class="mb-3" height="40">
+        <div class="col-lg-3 col-md-6 footer-brand">
+          <img src="images/logo.svg" alt="GripNova Logo" height="42">
           <p class="opacity-70 mt-3">High-end automotive workshop providing tyre replacements, 3D computer alignments, suspension repair, and battery checks.</p>
           <div class="d-flex gap-2 mt-3">
             <a href="#" class="control-btn"><i class="fab fa-facebook-f"></i></a>
