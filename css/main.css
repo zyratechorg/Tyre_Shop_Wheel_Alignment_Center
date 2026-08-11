@@ -550,7 +550,7 @@ footer .footer-brand img {
 }
 
 [dir="rtl"] footer .footer-brand {
-  align-items: flex-end;
+  align-items: flex-start;
 }
 
 [dir="rtl"] footer .footer-brand img {
