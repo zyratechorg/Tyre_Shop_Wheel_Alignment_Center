@@ -553,6 +553,10 @@ footer .footer-brand img {
   align-items: flex-start;
 }
 
+[dir="rtl"] footer .footer-brand p {
+  text-align: right;
+}
+
 [dir="rtl"] footer .footer-brand img {
   object-position: right center;
 }
