@@ -14,10 +14,10 @@
   --border-color: #e2e8f0;
   
   /* Glassmorphism Variables */
-  --glass-bg: rgba(255, 255, 255, 0.65);
-  --glass-border: rgba(255, 255, 255, 0.4);
-  --glass-shadow: rgba(15, 23, 42, 0.08);
-  --glass-blur: 16px;
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: rgba(15, 23, 42, 0.05);
+  --glass-blur: 10px;
 
   /* Card Colors */
   --card-bg: #ffffff;
@@ -43,10 +43,10 @@
   --border-color: #1e293b;
 
   /* Glassmorphism Variables */
-  --glass-bg: rgba(15, 23, 42, 0.6);
-  --glass-border: rgba(255, 255, 255, 0.08);
-  --glass-shadow: rgba(0, 0, 0, 0.3);
-  --glass-blur: 20px;
+  --glass-bg: rgba(15, 23, 42, 0.3);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-shadow: rgba(0, 0, 0, 0.2);
+  --glass-blur: 12px;
 
   /* Card Colors */
   --card-bg: #0f172a;
